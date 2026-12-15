@@ -1,3 +1,5 @@
+using WeatherApiRedis.Endpoints;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -13,6 +15,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.MapHelloEndpoints();
 
 var summaries = new[]
 {

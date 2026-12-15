@@ -4,3 +4,8 @@ GET {{WeatherApiRedis_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{WeatherApiRedis_HostAddress}}/api/hello
+Accept: application/json
+
+###
