@@ -17,9 +17,9 @@
 
 ## 2. Hardcoded endpoint
 
-- [ ] Create a `WeatherResponse` DTO (city, temperature, conditions, humidity)
-- [ ] Create `IWeatherService` / `WeatherService` returning hardcoded data; register it in DI
-- [ ] Create `WeatherController` with `GET /api/weather/{city}`
+- [x] Create a `WeatherResponse` DTO (city, temperature, conditions, humidity)
+- [x] Create `IWeatherService` / `WeatherService` returning hardcoded data; register it in DI
+- [x] Create `WeatherController` with `GET /api/v1/weather/{city}`
 
 ## 3. Deploy the API (Render)
 

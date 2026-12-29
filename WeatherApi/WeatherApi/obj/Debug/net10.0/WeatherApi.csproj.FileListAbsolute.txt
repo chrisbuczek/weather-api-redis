@@ -32,3 +32,11 @@
 /Users/krzysztofbuczek/Web Development Projects/weather-api-redis/WeatherApi/WeatherApi/obj/Debug/net10.0/WeatherApi.pdb
 /Users/krzysztofbuczek/Web Development Projects/weather-api-redis/WeatherApi/WeatherApi/obj/Debug/net10.0/WeatherApi.genruntimeconfig.cache
 /Users/krzysztofbuczek/Web Development Projects/weather-api-redis/WeatherApi/WeatherApi/obj/Debug/net10.0/ref/WeatherApi.dll
+/private/tmp/claude-501/s/761781235875/scratchpad/build/appsettings.Development.json
+/private/tmp/claude-501/s/761781235875/scratchpad/build/appsettings.json
+/private/tmp/claude-501/s/761781235875/scratchpad/build/WeatherApi.staticwebassets.endpoints.json
+/private/tmp/claude-501/s/761781235875/scratchpad/build/WeatherApi
+/private/tmp/claude-501/s/761781235875/scratchpad/build/WeatherApi.deps.json
+/private/tmp/claude-501/s/761781235875/scratchpad/build/WeatherApi.runtimeconfig.json
+/private/tmp/claude-501/s/761781235875/scratchpad/build/WeatherApi.dll
+/private/tmp/claude-501/s/761781235875/scratchpad/build/WeatherApi.pdb
